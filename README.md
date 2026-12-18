@@ -67,7 +67,7 @@ No mocked or hardcoded results. ML Flow fits authentic Scikit-learn estimators:
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 ml-flow/
