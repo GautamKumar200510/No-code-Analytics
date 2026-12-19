@@ -57,7 +57,7 @@ No mocked or hardcoded results. ML Flow fits authentic Scikit-learn estimators:
 
 ---
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 | Layer | Technologies |
 |---|---|
