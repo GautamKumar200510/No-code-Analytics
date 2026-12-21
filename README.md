@@ -181,7 +181,7 @@ Open your browser to: **`http://localhost:3000`**
 
 ---
 
-## 📖 How to Build a Visual Pipeline (Step-by-Step)
+##  How to Build a Visual Pipeline (Step-by-Step)
 
 1. **Load a Template or Start Clean:** Click **"Visual Workflow"** in the top navigation. Select **Iris Flower Classifier** or drag blocks from the left sidebar.
 2. **Connect Nodes:** Connect the right handle (output) of each node to the left handle (input) of the next node:
