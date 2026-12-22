@@ -212,7 +212,7 @@ Open your browser to: **`http://localhost:3000`**
 
 ---
 
-## 🎓 Target Audience
+##  Target Audience
 
 - **Students & Beginners:** Learn ML concepts like overfitting, train-test splits, confusion matrices, and feature importance visually without getting stuck in syntax errors.
 - **Educators:** Use interactive diagrams and real-time execution in classroom demonstrations.
